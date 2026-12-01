@@ -43,10 +43,13 @@
 
 | Projet | Techno | Description |
 |---|---|---|
+| [**L3I-Projet-Python**](https://github.com/salmaanoud/L3I-Projet-Python) 👥 | Python, Tkinter | Projet de mineure en trinôme avec Salma et Ines : application de gestion de fichiers audio MP3 et FLAC (métadonnées, playlists XSPF, lecture audio, pochettes d'albums), en console et en interface graphique. Ma part : la classe `Track`, l'extraction des métadonnées, la console (CLI), la modification des tags (CLI et interface), la composition de playlist par glisser-déposer, le réglage du volume et les tests automatiques |
 | [**Cabinet-Medical**](https://github.com/m-sy21/L3I_SAE_C2_Cabinet-Medical) | PHP | SAÉ de L3 : application de gestion d'un cabinet médical pluridisciplinaire, qui centralise les informations liées aux patients et aux praticiens |
 | [**MP3**](https://github.com/m-sy21/MP3) | Java | Application pour manipuler des fichiers MP3, en extraire les métadonnées et générer des playlists dans différents formats, avec deux modes : console (CLI) et interface graphique (GUI) |
 | [**IM-Station**](https://github.com/m-sy21/IM-Station) | PHP | Site web de consultation des carburants en France métropolitaine : on choisit une région, un département et une ville pour afficher les stations-service et leurs prix en temps réel |
 | [**Souris**](https://github.com/m-sy21/Souris) | Java | Simulation multi-agents de souris sur une grille 2D : chaque souris est un agent indépendant qui perçoit son environnement local et prend ses propres décisions |
+
+👥 *projet d'équipe (dépôt de Salma)*
 
 ---
 
