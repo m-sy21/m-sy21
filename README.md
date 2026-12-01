@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=F9A8D4&height=180&section=header&text=Meriem%20SIMYA&fontSize=44&fontColor=6B1F4B&fontAlignY=38&animation=fadeIn" alt="Meriem SIMYA" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=600&height=45&lines=%C3%89tudiante%20en%20L3%20Informatique;Java%20%C2%B7%20PHP%20%C2%B7%20Python%20%C2%B7%20C;%C3%80%20la%20recherche%20d%27un%20stage%20%F0%9F%AA%B7" alt="Étudiante en L3 Informatique · Java · PHP · Python · C · À la recherche d'un stage"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=600&height=45&lines=%C3%89tudiante%20en%20L3%20Informatique;Java%20%C2%B7%20PHP%20%C2%B7%20Python%20%C2%B7%20C;%C3%80%20la%20recherche%20d%27un%20stage%20%F0%9F%90%88" alt="Étudiante en L3 Informatique · Java · PHP · Python · C · À la recherche d'un stage"/>
 
 **CY Cergy Paris Université** · Paris, France
 
